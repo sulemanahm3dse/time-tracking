@@ -1,0 +1,10 @@
+{
+  "name": "Time Tracker",
+  "short_name": "Tracker",
+  "description": "Personal daily activity and time tracking",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5b4fe0",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
