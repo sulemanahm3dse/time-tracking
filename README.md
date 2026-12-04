@@ -136,4 +136,3 @@ by `userId`**. `VAPID_PRIVATE_KEY`, `DATABASE_URL`, `AUTH_SECRET` and `CRON_SECR
 * The app is designed for a single process and a handful of users (a personal tool). Login has no rate limiting.
 * Importing the same export twice creates duplicates (use *Delete all data* first to replace).
 * Push delivery is best-effort by nature (browsers/OS can delay or drop it); failed endpoints are retried and pruned.
-# time-tracking
